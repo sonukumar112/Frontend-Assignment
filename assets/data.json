@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "DeepTech Mindset",
+    "description": "Ability to comprehend new ideas, think abstract, brainstorm more, ask questions, be excited about new possibilities through Technology.",
+    "category": "Mindset"
+  },
+  {
+    "id": 2,
+    "title": "Documentation",
+    "description": "Understanding the importance of documentation in the development lifecycle to ensure maintainability and scalability.",
+    "category": "Skill"
+  },
+  {
+    "id": 3,
+    "title": "Aesthetic Sense",
+    "description": "Developing an eye for detail and design to create visually appealing and user-friendly interfaces.",
+    "category": "Skill"
+  },
+  {
+    "id": 4,
+    "title": "Logic Execution",
+    "description": "Transforming abstract requirements into concrete, functional, and efficient code logic.",
+    "category": "Skill"
+  },
+  {
+    "id": 5,
+    "title": "Level-5 Leadership",
+    "description": "Building enduring greatness through a paradoxical blend of personal humility and professional will.",
+    "category": "Values"
+  },
+   {
+    "id": 6,
+    "title": "Innovation Training",
+    "description": "Structured approaches to fostering creativity and generating breakthrough technological solutions.",
+    "category": "Training"
+  }
+]
